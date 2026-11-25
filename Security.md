@@ -21,8 +21,10 @@ Full policy: `SECURITY.md` in the repository.
   source-available dependencies.
 - CodeQL on PRs and weekly; Scorecard weekly; secret scanning with push protection.
 
-## Known gap
+## Dependency review
 
-GitHub dependency review is currently unavailable because the repository
-dependency graph does not resolve (issue #27). `pnpm audit --prod --audit-level=high`
-runs in CI as the interim gate.
+The repository dependency graph resolves again, so `dependency-review.yml` runs on
+every pull request and blocks vulnerable additions (fail on moderate or worse) and
+copyleft licences. `pnpm audit --prod --audit-level=high` stays in CI as the second
+gate: dependency review inspects the PR diff, the audit inspects the installed
+production tree.
