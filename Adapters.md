@@ -8,10 +8,15 @@ An adapter maps one source to `Card`s. Three ways to define one:
    in `registry/adapters.json`.
 3. **Custom implementation** of `SourceAdapter` for databases, GraphQL or files.
 
-## First-party set (M2)
+## First-party set
 
-arXiv, Open Library, TheMealDB, TMDB — chosen for documented terms and clear
-attribution requirements.
+arXiv, Open Library, TheMealDB and TMDB (M2), plus Hacker News through the Algolia
+search API — all chosen for documented terms and clear attribution requirements. The
+generated catalog at <https://joeyhammoth.github.io/Swipeline/adapters/> is the list
+of record; `registry/adapters.json` is what generates it.
+
+A community adapter is listed on the same terms, with one addition: `conformance:
+"passing"` needs a `conformanceEvidence` link to a run anyone can open.
 
 ## Rules
 

@@ -26,12 +26,14 @@ Each layer depends only on the layers below it. `core` has one runtime dependenc
 
 - Contracts: `docs/architecture/contracts.md`
 - Overview and failure modes: `docs/architecture/overview.md`
-- Decision records: `docs/adr/` (14 ADRs covering monorepo shape, schema strategy,
+- Decision records: `docs/adr/` (17 ADRs covering monorepo shape, schema strategy,
   event sourcing, the DeckStore contract, vector search, licensing, toolchain,
-  repo ownership, and the Web Component as reference binding)
+  repo ownership, the Web Component as reference binding, the public API freeze and
+  the versioned docs archive)
 - Open questions: `docs/decisions/open-questions.md`
 
 ## Repo layout
 
-`packages/` holds one package per seam; only `core` exists today. `adapters/`,
-`examples/`, `templates/` and `registry/` are described in their own READMEs.
+`packages/` holds one package per seam — 31 of them, from `core` and `rank`
+through the adapters, stores, server, CLI and the five bindings. `examples/`,
+`templates/`, `registry/` and `rfcs/` are described in their own READMEs.

@@ -12,8 +12,11 @@ Swipe-first discovery toolkit: connect any source, get a ranked and swipeable de
 
 ## Status
 
-Pre-alpha, M0 foundation. Schemas and repository infrastructure exist; the deck
-engine lands in M1. Nothing is published to npm yet.
+Alpha: implemented, not published. Thirty-one packages at `0.4.1` cover the
+engine, five bindings, the server and the CLI, and the API surface is frozen for
+1.0. The versions exist in the repository and not in a registry yet, so there is
+nothing to install from npm; the
+[roadmap](https://joeyhammoth.github.io/Swipeline/roadmap) is the status of record.
 
 ## Why Swipeline?
 
