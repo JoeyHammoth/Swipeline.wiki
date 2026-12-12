@@ -3,52 +3,33 @@
 Swipe-first discovery toolkit: connect any source, get a ranked and swipeable deck, keep a portable history.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/JoeyHammoth/Swipeline/images/open-source-and-coding.png" width="180" alt="3D illustration of source code and open collaboration">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoeyHammoth/Swipeline/main/docs/public/brand/banner-dark.svg">
+    <img alt="Swipeline: from any source to a ranked deck" src="https://raw.githubusercontent.com/JoeyHammoth/Swipeline/main/docs/public/brand/banner-light.svg" width="100%">
+  </picture>
 </p>
 
-- **Repository:** https://github.com/JoeyHammoth/Swipeline
-- **Documentation:** https://joeyhammoth.github.io/Swipeline/
-- **Board:** https://github.com/users/JoeyHammoth/projects/12
-
-## Status
-
-Alpha: implemented, not published. Thirty-one packages at `0.4.1` cover the
-engine, five bindings, the server and the CLI, and the API surface is frozen for
-1.0. The versions exist in the repository and not in a registry yet, so there is
-nothing to install from npm; the
-[roadmap](https://joeyhammoth.github.io/Swipeline/roadmap) is the status of record.
-
-## Why Swipeline?
-
-| | |
-|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/JoeyHammoth/Swipeline/images/modular.png" width="40" alt="Puzzle piece icon"> | **Modular.** Source, storage, ranking and UI are small packages behind typed interfaces. Use one, a few, or all of them. |
-| <img src="https://raw.githubusercontent.com/wiki/JoeyHammoth/Swipeline/images/local-first.png" width="40" alt="Privacy lock icon"> | **Local-first.** Tier 1 keeps cards, events and profiles on the device, with no telemetry and no Swipeline servers. |
-| <img src="https://raw.githubusercontent.com/wiki/JoeyHammoth/Swipeline/images/any-source.png" width="40" alt="Plug icon"> | **Any source.** Declarative mappings cover most JSON and REST APIs; a typed adapter covers the rest. |
-| <img src="https://raw.githubusercontent.com/wiki/JoeyHammoth/Swipeline/images/ranking.png" width="40" alt="Bar chart icon"> | **Measurable ranking.** A synthetic-user benchmark turns "the deck got better" into a number in CI. |
+This wiki is the community notice-board: frequently asked questions, troubleshooting and pointers. The [documentation site](https://joeyhammoth.github.io/Swipeline/) is the canonical reference, and the source for these pages is [`docs/wiki/`](https://github.com/JoeyHammoth/Swipeline/tree/main/docs/wiki) in the main repository.
 
 ## Start here
 
-| Page | What it covers |
+| If you want to | Read |
 |---|---|
-| <img src="https://raw.githubusercontent.com/wiki/JoeyHammoth/Swipeline/images/modular.png" width="24" alt=""> [[Architecture]] | Layers, invariants, and where each decision is recorded |
-| <img src="https://raw.githubusercontent.com/wiki/JoeyHammoth/Swipeline/images/ranking.png" width="24" alt=""> [[Roadmap]] | Milestones with acceptance criteria |
-| <img src="https://raw.githubusercontent.com/wiki/JoeyHammoth/Swipeline/images/any-source.png" width="24" alt=""> [[Adapters]] | First-party sources, the registry, and how to add one |
-| <img src="https://raw.githubusercontent.com/wiki/JoeyHammoth/Swipeline/images/tested.png" width="24" alt=""> [[Contributing]] | Setup, DCO, review expectations |
-| <img src="https://raw.githubusercontent.com/wiki/JoeyHammoth/Swipeline/images/local-first.png" width="24" alt=""> [[Security]] | Reporting a vulnerability, response targets |
+| Build a deck | [Quickstart](https://joeyhammoth.github.io/Swipeline/getting-started/quickstart) |
+| Understand the pieces | [Architecture](Architecture) and [the docs](https://joeyhammoth.github.io/Swipeline/concepts/architecture) |
+| Add a data source | [Adapters](Adapters) and [write an adapter](https://joeyhammoth.github.io/Swipeline/guides/write-an-adapter) |
+| Fix a setup problem | [Troubleshooting](Troubleshooting) |
+| Ask a question | [FAQ](FAQ) and [Discussions](https://github.com/JoeyHammoth/Swipeline/discussions) |
+| Contribute | [Contributing](Contributing) |
 
-## The short version
+## Status
 
-The event log is the source of truth; profiles are derived and rebuildable. The
-engine is a framework-neutral observable store (`getSnapshot` / `subscribe` /
-`dispatch`), so bindings are thin and CI fails if a non-binding package imports a
-UI framework. Local-first by default: Tier 1 makes no network request the
-developer did not configure.
+Alpha: implemented, not published. Thirty-one packages at `0.4.1` cover the engine, five bindings, the server and the CLI, and the API surface is frozen for 1.0. The versions exist in this repository and not in a registry yet, so there is nothing to install from npm. The [roadmap](Roadmap) is the short status; the [docs roadmap](https://joeyhammoth.github.io/Swipeline/roadmap) is the record.
 
-## Build with us
+## Project links
 
-Start with a source adapter, a card template, a rank stage, a binding or a docs
-fix. Browse [good first issues](https://github.com/JoeyHammoth/Swipeline/issues?q=is%3Aopen+label%3A%22good+first+issue%22)
-or read the [contributor guide](https://github.com/JoeyHammoth/Swipeline/blob/main/CONTRIBUTING.md).
-
-Icons and illustration by [Icons8](https://icons8.com).
+- **Repository:** <https://github.com/JoeyHammoth/Swipeline>
+- **Documentation:** <https://joeyhammoth.github.io/Swipeline/>
+- **Playground:** <https://joeyhammoth.github.io/Swipeline/playground>
+- **Board:** <https://github.com/users/JoeyHammoth/projects/12>
+- **Discussions:** <https://github.com/JoeyHammoth/Swipeline/discussions>

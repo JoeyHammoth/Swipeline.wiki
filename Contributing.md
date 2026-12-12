@@ -1,10 +1,6 @@
 # Contributing
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/JoeyHammoth/Swipeline/images/open-source-and-coding.png" width="160" alt="3D illustration of source code and open collaboration">
-</p>
-
-Full policy: `CONTRIBUTING.md` in the repository.
+Full policy: [`CONTRIBUTING.md`](https://github.com/JoeyHammoth/Swipeline/blob/main/CONTRIBUTING.md). The docs site has the short version at [Contributing](https://joeyhammoth.github.io/Swipeline/contributing/).
 
 ## Setup
 
@@ -15,32 +11,29 @@ corepack enable
 pnpm install && pnpm build && pnpm test
 ```
 
-Node 24+, pnpm 12 (pinned by `packageManager`). Biome lints and formats; `tsc`
-typechecks in strict mode.
+Node 24 or newer; pnpm 12 is pinned by `packageManager`. Biome lints and formats. `tsc` typechecks in strict mode.
 
-## Rules
+## Ground rules
 
-- Sign off every commit (`git commit -s`); the project uses the DCO, not a CLA.
-- One change per PR; squash merges keep `main` linear.
-- A changeset for every user-facing change.
-- Schema or public API changes start as an RFC in `rfcs/`.
-- No framework imports outside binding packages (`pnpm check:boundaries`).
+- Sign off commits (`git commit -s`). The project uses the DCO, not a CLA.
+- One change per pull request. Squash merges keep `main` linear.
+- Add a changeset for every user-facing change.
+- Schema or public API changes start as an [RFC](https://joeyhammoth.github.io/Swipeline/contributing/rfcs).
+- No framework imports outside binding packages. `pnpm check:boundaries` enforces it.
+- Accessibility is not optional: buttons, a keyboard path and reduced motion for every deck.
+
+## Where to start
+
+| Kind | Start with |
+|---|---|
+| New adapter | [Write a source adapter](https://joeyhammoth.github.io/Swipeline/guides/write-an-adapter) |
+| Card templates | [Custom card templates](https://joeyhammoth.github.io/Swipeline/guides/custom-card-template) |
+| Docs | Any page with a stale or missing section |
+| Ranking | [Write a rank stage](https://joeyhammoth.github.io/Swipeline/guides/write-a-rank-stage) |
+| Bindings | [Write a UI binding](https://joeyhammoth.github.io/Swipeline/guides/write-a-binding) |
+
+Issues labelled `good first issue` are scoped to finish in a day, with the files to touch named in the issue.
 
 ## Review
 
-CI must be green (lint, types, tests, build, package lint, boundaries, licenses,
-DCO, CodeQL, docs). One maintainer approval. Accessibility impact is considered in
-every UI change.
-
-## Good first contributions
-
-| | |
-|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/JoeyHammoth/Swipeline/images/any-source.png" width="36" alt="Plug icon"> | **New adapter.** Map one documented API into `Card`s, record fixtures and declare attribution. |
-| <img src="https://raw.githubusercontent.com/wiki/JoeyHammoth/Swipeline/images/modular.png" width="36" alt="Puzzle piece icon"> | **Card template.** Build a custom card without changing the deck engine. |
-| <img src="https://raw.githubusercontent.com/wiki/JoeyHammoth/Swipeline/images/tested.png" width="36" alt="Test tube icon"> | **Docs or tests.** Fix a stale page or add a deterministic test at a public interface. |
-
-Browse [good first issues](https://github.com/JoeyHammoth/Swipeline/issues?q=is%3Aopen+label%3A%22good+first+issue%22)
-to find scoped work with the files to touch named in the issue.
-
-Icons and illustration by [Icons8](https://icons8.com).
+CI must be green: lint, typecheck, tests, build, publint, boundaries, licences, one copy of `svelte` and `vite`, DCO, CodeQL and dependency review. One maintainer approval follows. The pull request template asks for evidence and merge risk; filling it in shortens review.
